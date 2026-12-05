@@ -23,7 +23,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
 <script>
 const { createElement: h, useState, useEffect, useRef } = React;
-const RECIPES_KEY = "rezeptbuch_v39";
+const RECIPES_KEY = "rezeptbuch_v40";
 // Simple SVG icon components - no external dependency needed
 function Icon({ children, size = 20, color = "currentColor", style = {} }) {
   return h('svg', { width: size, height: size, viewBox: "0 0 24 24", fill: "none", stroke: color, strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round", style: { flexShrink: 0, ...style } }, children);
@@ -1458,6 +1458,57 @@ const defaultRecipes = [
       { title: "Knödel anbraten & servieren", desc: "Knödel gut abtropfen lassen und ein paar Minuten in 2 EL Butter rundum goldbraun anbraten. Mit der Schwammerlsauce servieren, optional Kürbiskerne drüber. 🎃", timer: null },
     ],
     notes: "Knödel nach einem veganen Instagram-Rezept (gesamt ca. 1588 kcal, 80 g Eiweiß für 9 Knödel). Sauce nach backenmitchristina.at (Eierschwammerlsauce, 4,7 ★ bei 153 Bewertungen), auf 3 Portionen skaliert. Vegan: Butterschmalz durch Öl, Sahne durch Hafer-Cuisine ersetzen. Alternative zur Sauce: klassische Salbeibutter."
+  },
+  {
+    id: 39,
+    emoji: "🍔",
+    title: "Brioche-Burger mit Zwiebelchutney",
+    desc: "Selbstgebackene Brioche Buns, Patties aus Mühlen Hack, Cheddar, Burgersauce und rotes Zwiebelchutney",
+    servings: 2,
+    tags: ["vegetarisch", "backen", "hefeteig", "burger"],
+    ingredients: [
+      { amount: 1, unit: "h", name: "—— BUNS (5 Stück) ——" },
+      { amount: 125, unit: "ml", name: "Vollmilch" },
+      { amount: 25, unit: "ml", name: "Sahne" },
+      { amount: 18, unit: "g", name: "Zucker" },
+      { amount: 2, unit: "g", name: "Trockenhefe" },
+      { amount: 5, unit: "g", name: "Salz" },
+      { amount: 83, unit: "g", name: "Weizenmehl Type 550" },
+      { amount: 192, unit: "g", name: "Weizenmehl Type 405" },
+      { amount: 35, unit: "g", name: "Butter, weich" },
+      { amount: 1, unit: "", name: "Eistreiche-Ei" },
+      { amount: 1, unit: "EL", name: "Sesam" },
+      { amount: 1, unit: "h", name: "—— PATTIES (4 Stück) ——" },
+      { amount: 360, unit: "g", name: "Vegetarisches Mühlen Hack (2 Packungen)" },
+      { amount: 2, unit: "TL", name: "Speisestärke" },
+      { amount: 3, unit: "EL", name: "Paniermehl" },
+      { amount: 1, unit: "TL", name: "Senf, mittelscharf" },
+      { amount: 1, unit: "Prise", name: "Pfeffer" },
+      { amount: 2, unit: "EL", name: "Bratöl" },
+      { amount: 4, unit: "", name: "Scheiben Cheddar" },
+      { amount: 1, unit: "h", name: "—— BURGERSAUCE ——" },
+      { amount: 80, unit: "g", name: "Mayonnaise" },
+      { amount: 0.5, unit: "EL", name: "Curryketchup" },
+      { amount: 0.5, unit: "TL", name: "Weißweinessig" },
+      { amount: 0.5, unit: "TL", name: "Senf, mittelscharf (Sauce)" },
+      { amount: 0.5, unit: "EL", name: "Gurkenwasser" },
+      { amount: 1, unit: "", name: "Gewürzgurke (Sauce)" },
+      { amount: 1, unit: "h", name: "—— BELAG ——" },
+      { amount: 4, unit: "EL", name: "Rotes Zwiebelchutney (Rezept im Buch)" },
+      { amount: 4, unit: "", name: "Salatblätter" },
+      { amount: 2, unit: "", name: "Gewürzgurken (Belag)" },
+    ],
+    steps: [
+      { title: "Vortag: Teig kneten", desc: "125 ml Milch, 25 ml Sahne, 18 g Zucker und 2 g Trockenhefe mischen. 83 g Mehl 550, 192 g Mehl 405 und 5 g Salz dazu, 3 Min. langsam, dann 3 Min. mittel kneten. 35 g Butter stückchenweise einarbeiten und 8–10 Min. weiterkneten, bis der Teig glatt ist.", timer: null },
+      { title: "Vortag: Gehen & kalt stellen", desc: "Teig in geölte Schüssel geben, 1 Std. bei Zimmertemperatur gehen lassen, dann luftdicht abgedeckt über Nacht in den Kühlschrank.", timer: 3600 },
+      { title: "Vortag: Sauce anrühren", desc: "1 Gewürzgurke sehr fein hacken. Mit 80 g Mayo, ½ EL Curryketchup, ½ TL Weißweinessig, ½ TL Senf und ½ EL Gurkenwasser glatt rühren. Abgedeckt im Kühlschrank durchziehen lassen.", timer: null },
+      { title: "Buns formen – 60 bis 90 Min.", desc: "Teig in 5 Stücke à ca. 95 g teilen, rund schleifen, aufs Blech setzen und mit der Hand auf 9–10 cm flachdrücken. Abgedeckt 60–90 Min. gehen lassen, bis sie sichtbar aufgegangen sind.", timer: 4500 },
+      { title: "Buns backen – 15 bis 20 Min.", desc: "Ofen auf 190–200 °C Ober-/Unterhitze. Buns mit Eistreiche aus 1 verquirltem Ei bepinseln, 1 EL Sesam drüber und 15–20 Min. goldbraun backen. Auf dem Gitter abkühlen lassen.", timer: 1080 },
+      { title: "Patties formen", desc: "360 g Mühlen Hack mit 2 TL Speisestärke, 3 EL Paniermehl, 1 TL Senf und 1 Prise Pfeffer verkneten. 4 Patties formen, etwas größer als die Buns, ca. 1,5 cm dick, mit kleiner Mulde in der Mitte. 10–15 Min. kalt stellen.", timer: 900 },
+      { title: "Patties braten", desc: "2 EL Bratöl erhitzen, Patties bei mittlerer bis hoher Hitze von beiden Seiten kross braten. Zum Schluss je 1 Scheibe Cheddar drauflegen und kurz einen Deckel drauf, bis er schmilzt.", timer: null },
+      { title: "Bauen 🍔", desc: "Buns aufschneiden und die Innenseiten kurz in der Pfanne antoasten. Unten Burgersauce, Salatblätter (je 1), Patty mit Käse, 1 EL Zwiebelchutney und Gurkenscheiben von 2 Gewürzgurken, Deckel drauf.", timer: null },
+    ],
+    notes: "Buns = Brioche-Teig aus dem Buch, halbe Menge, mit weniger Zucker (Richtwert Küchenmomente: 30 g auf 500 g Mehl) und mehr Salz (8 g auf 500 g Mehl). Halbe Hefe wegen Übernachtgare. Ergibt 5 Buns – einer übrig, lässt sich einfrieren. Sauce nach Berliner Kurier, halbiert, Zwiebel weggelassen wegen Chutney. Patty-Bindung angelehnt an Lecker (vegane Frikadellen). Dazu passen Pommes oder Süßkartoffel-Pommes aus dem Airfryer."
   },
 ];
 function fmtTime(s) {
